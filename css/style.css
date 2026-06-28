@@ -1,0 +1,213 @@
+/* Google Fonts & Import Variables */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+    --bg-primary: #f8fafc;
+    --bg-secondary: #ffffff;
+    --bg-accent: #f1f5f9;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --brand-color: #2563eb;
+    --brand-hover: #1d4ed8;
+    --brand-light: #eff6ff;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --border-color: #e2e8f0;
+    --radius-lg: 12px;
+    --radius-md: 8px;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-accent: #334155;
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --brand-color: #3b82f6;
+    --brand-hover: #60a5fa;
+    --brand-light: #1e3a8a;
+    --border-color: #334155;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.5);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: var(--transition);
+    padding-top: 70px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Навигация */
+.navbar {
+    background-color: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--text-primary) !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--brand-color) !important;
+}
+
+/* Боковое меню (Sidebar) для уроков */
+.sidebar {
+    position: fixed;
+    top: 70px;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    padding: 20px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: var(--bg-secondary);
+    border-right: 1px solid var(--border-color);
+    width: 280px;
+    transition: var(--transition);
+}
+
+.sidebar .nav-link {
+    padding: 10px 15px;
+    border-radius: var(--radius-md);
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+.sidebar .nav-link.active {
+    background-color: var(--brand-light);
+    color: var(--brand-color) !important;
+    font-weight: 600;
+}
+
+/* Контентный блок для структуры со скроллом */
+.main-content-with-sidebar {
+    margin-left: 280px;
+    padding: 30px;
+    flex: 1;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    .sidebar.show {
+        transform: translateX(0);
+    }
+    .main-content-with-sidebar {
+        margin-left: 0;
+    }
+}
+
+/* Компоненты UI */
+.card-custom {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+.btn-brand {
+    background-color: var(--brand-color);
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 10px 24px;
+    font-weight: 500;
+    border: none;
+    transition: var(--transition);
+}
+
+.btn-brand:hover {
+    background-color: var(--brand-hover);
+    color: #fff;
+}
+
+/* Тесты и интерактив */
+.test-option {
+    background: var(--bg-accent);
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.test-option:hover {
+    border-color: var(--brand-color);
+}
+
+.test-option.selected {
+    background-color: var(--brand-light);
+    border-color: var(--brand-color);
+}
+
+.test-option.correct {
+    background-color: rgba(16, 185, 129, 0.15);
+    border-color: var(--success);
+}
+
+.test-option.wrong {
+    background-color: rgba(239, 68, 68, 0.15);
+    border-color: var(--danger);
+}
+
+/* Педагогические блоки выделения */
+.info-block {
+    border-left: 4px solid var(--brand-color);
+    background: var(--bg-accent);
+    padding: 20px;
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    margin: 20px 0;
+}
+
+.info-block-danger { border-left-color: var(--danger); }
+.info-block-success { border-left-color: var(--success); }
+.info-block-warning { border-left-color: var(--warning); }
+
+/* Стилизация кода */
+pre {
+    background: #1e1e2e !important;
+    color: #cdd6f4;
+    padding: 20px;
+    border-radius: var(--radius-lg);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    overflow-x: auto;
+    position: relative;
+}
+
+.code-badge {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    font-size: 0.75rem;
+    color: #6c7086;
+    text-transform: uppercase;
+}
+
+/* Футер */
+footer {
+    background-color: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+    padding: 30px 0;
+    margin-top: auto;
+    transition: var(--transition);
+}

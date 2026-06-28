@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О дисциплине | ЦОР</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+        <div class="container px-4">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <img src="images/logo.png" alt="Логотип" class="navbar-logo me-2">
+                <span class="brand-text">WebDev<span class="text-accent">.Edu</span></span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-collapse="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <!-- Ссылки теперь аккуратно сдвинуты в центр/правую часть через ms-auto -->
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-links-glowme">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Обучение</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">О дисциплине</a></li>
+                    <li class="nav-item"><a class="nav-link" href="course.html">Обучение</a></li>
+                    <li class="nav-item"><a class="nav-link nav-exam-btn" href="course.html">Итоговый Экзамен</a></li>
+                </ul>
+                
+                <!-- Кнопка темы с небольшим отступом слева -->
+                <div class="ms-lg-4 d-flex align-items-center">
+                    <button class="btn btn-theme-toggle rounded-circle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb bg-light p-2 rounded" id="dynamic-breadcrumbs"></ol>
+        </nav>
+    </div>
+
+    <main class="container py-4">
+        <h1 class="fw-bold mb-4">Паспорт учебной дисциплины</h1>
+        
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="p-4 bg-white rounded shadow-sm border h-100">
+                    <h3 class="text-primary fw-bold mb-3"><i class="fas fa-bullseye me-2"></i>Цель дисциплины</h3>
+                    <p>Формирование комплексной теоретической базы и практических инженерно-дизайнерских навыков в сфере проектирования, верстки, программирования и публикации современных адаптивных кроссбраузерных веб-ресурсов.</p>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="p-4 bg-white rounded shadow-sm border h-100">
+                    <h3 class="text-success fw-bold mb-3"><i class="fas fa-tasks me-2"></i>Основные задачи</h3>
+                    <ul>
+                        <li>Изучение семантических стандартов HTML5 и спецификаций CSS3.</li>
+                        <li>Освоение программирования сценариев поведения на языке JavaScript.</li>
+                        <li>Понимание методологий UI/UX дизайна и прототипирования.</li>
+                        <li>Обучение работе с системами контроля версий Git/GitHub.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5">
+            <h3 class="fw-bold mb-3">Формируемые профессиональные компетенции</h3>
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Код</th>
+                            <th>Наименование компетенции</th>
+                            <th>Ожидаемый результат (Студент должен знать/уметь)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold text-primary">ПК 01.01</td>
+                            <td>Разработка макетов и прототипов UI/UX интерфейсов</td>
+                            <td>Принципы композиции, колористики, правила юзабилити, сетки разметки интерфейсов.</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">ПК 01.02</td>
+                            <td>Адаптивная семантическая верстка веб-страниц</td>
+                            <td>Спецификации HTML5/CSS3, адаптивные сетки Flexbox, Grid Layout, медиазапросы.</td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold text-primary">ПК 01.03</td>
+                            <td>Программирование на стороне клиента (Frontend)</td>
+                            <td>Базовый синтаксис JavaScript, манипуляции с объектной моделью документа (DOM), обработка событий.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-5">
+        <div class="container text-center text-md-start">
+            <p class="m-0 small fw-medium">Разработчик: <strong>Асылбекова М.В.</strong>, Преподаватель специальных дисциплин © 2026.</p>
+        </div>
+    </footer>
+
+    <script src="js/course_data.js"></script>
+    <script src="js/course_engine.js"></script>
+</body>
+</html>

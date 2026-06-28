@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЦОР | Web-разработка и дизайн</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <img src="images/logo.png" alt="Логотип" class="me-2" style="height: 28px; width: auto; object-fit: contain;">
+                WebDev.Edu
+            </a>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">О дисциплине</a></li>
+                    <li class="nav-item"><a class="nav-link" href="course.html">Обучение (Все уроки)</a></li>
+                    <li class="nav-item"><a class="nav-link text-danger fw-bold" href="course.html">Итоговый Экзамен</a></li>
+                </ul>
+                <button class="btn btn-outline-secondary rounded-circle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-5 text-center text-lg-start bg-light border-bottom" style="background: linear-gradient(135deg, rgba(37,99,235,0.05) 0%, rgba(16,185,129,0.05) 100%);">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill mb-3">Авторский курс преподавателя Асылбековой М.В.</span>
+                    <h1 class="display-3 fw-bold text-dark mb-3">WEB-РАЗРАБОТКА И ДИЗАЙН</h1>
+                    <p class="lead text-secondary mb-4">Современный цифровой образовательный ресурс для глубокого теоретического и практического изучения передовых технологий проектирования и создания веб-интерфейсов.</p>
+                    <div class="d-grid gap-3 d-sm-flex">
+                        <a href="course.html" class="btn btn-brand btn-lg px-4"><i class="fas fa-graduation-cap me-2"></i>Начать обучение</a>
+                        <a href="about.html" class="btn btn-outline-secondary btn-lg px-4"><i class="fas fa-info-circle me-2"></i>О дисциплине</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Web-Development" class="img-fluid rounded-3 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <section class="row g-4 text-center my-4">
+            <div class="col-12" data-aos="fade-up">
+                <h2 class="fw-bold">Погружение в мир Web-технологий</h2>
+                <p class="text-secondary max-w-2xl mx-auto">Дисциплина сочетает в себе инженерную логику программирования и творческое визуальное мышление проектировщика интерфейсов.</p>
+            </div>
+            
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-custom p-4 h-100">
+                    <div class="h1 text-primary mb-3"><i class="fas fa-laptop-code"></i></div>
+                    <h4 class="fw-bold">Что изучаем?</h4>
+                    <p class="text-secondary small">От структуры семантического кода HTML5 и архитектуры каскадных таблиц стилей CSS3 до сложной логики интерактивных скриптов на JS и построения гибких сеток Flexbox/Grid.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-custom p-4 h-100">
+                    <div class="h1 text-success mb-3"><i class="fas fa-compass"></i></div>
+                    <h4 class="fw-bold">Для чего нужно?</h4>
+                    <p class="text-secondary small">Web-разработка является основой современного цифрового пространства. Полученные знания позволят вам создавать посадочные страницы, корпоративные порталы и веб-сервисы.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-custom p-4 h-100">
+                    <div class="h1 text-warning mb-3"><i class="fas fa-palette"></i></div>
+                    <h4 class="fw-bold">UI/UX Проектирование</h4>
+                    <p class="text-secondary small">Особое внимание уделяется пользовательскому опыту, законам юзабилити, цветовой гармонии, современным паттернам проектирования интерфейсов и типографике.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 border-top" data-aos="fade-up">
+            <h3 class="fw-bold mb-4 text-center">Карьерный трек выпускника</h3>
+            <div class="row g-3">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card p-3 border-0 bg-light rounded shadow-sm text-center">
+                        <h5 class="fw-bold text-primary">Frontend Developer</h5>
+                        <p class="small text-muted">Создание клиентской интерактивной части сайтов.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card p-3 border-0 bg-light rounded shadow-sm text-center">
+                        <h5 class="fw-bold text-success">UI/UX Designer</h5>
+                        <p class="small text-muted">Проектирование логики пользовательского опыта и прототипов.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card p-3 border-0 bg-light rounded shadow-sm text-center">
+                        <h5 class="fw-bold text-warning">Layout Designer</h5>
+                        <p class="small text-muted">Специалист по кроссбраузерной и адаптивной верстке.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card p-3 border-0 bg-light rounded shadow-sm text-center">
+                        <h5 class="fw-bold text-danger">Fullstack-стажёр</h5>
+                        <p class="small text-muted">Комплексное понимание фронтенд и бэкенд технологий.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <h5 class="fw-bold m-0">Дисциплина «Web-разработка и дизайн»</h5>
+                    <p class="text-secondary small m-0">Интерактивный цифровой образовательный ресурс (ЦОР)</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="m-0 small fw-medium">Разработчик: <strong>Асылбекова М.В.</strong></p>
+                    <p class="text-secondary small m-0">Преподаватель специальных дисциплин © 2026. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+       <script src="js/course_data.js"></script>
+       <script src="js/course_engine.js"></script>
+    <script>AOS.init({ duration: 800, once: true });</script>
+</body>
+</html>
